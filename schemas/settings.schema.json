@@ -1299,6 +1299,12 @@
               "description": "Whether to use an external authentication flow.",
               "markdownDescription": "Whether to use an external authentication flow.\n\n- Category: `Security`\n- Requires restart: `yes`",
               "type": "boolean"
+            },
+            "apiBaseUrl": {
+              "title": "API Base URL",
+              "description": "The base URL for the Gemini API. If not set, defaults to the official Google endpoint. This can also be set via the GEMINI_API_BASE_URL environment variable.",
+              "markdownDescription": "The base URL for the Gemini API. If not set, defaults to the official Google endpoint. This can also be set via the GEMINI_API_BASE_URL environment variable.\n\n- Category: `Security`\n- Requires restart: `yes`",
+              "type": "string"
             }
           },
           "additionalProperties": false

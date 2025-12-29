@@ -1292,6 +1292,16 @@ const SETTINGS_SCHEMA = {
             description: 'Whether to use an external authentication flow.',
             showInDialog: false,
           },
+          apiBaseUrl: {
+            type: 'string',
+            label: 'API Base URL',
+            category: 'Security',
+            requiresRestart: true,
+            default: undefined as string | undefined,
+            description:
+              'The base URL for the Gemini API. If not set, defaults to the official Google endpoint. This can also be set via the GEMINI_API_BASE_URL environment variable.',
+            showInDialog: false,
+          },
         },
       },
     },
